@@ -1,0 +1,2 @@
+[File] Usuario Pepe inició sesión: 
+[File] Se creó un nuevo pedido #1234 
